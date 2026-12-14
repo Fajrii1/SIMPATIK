@@ -1,0 +1,316 @@
+<mxGraphModel dx="1500" dy="900" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2080" pageHeight="1800" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- ===== Kerangka flowmap: kolom per entitas ===== -->
+    <mxCell id="frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1">
+      <mxGeometry x="30" y="24" width="1990" height="1720" as="geometry" />
+    </mxCell>
+    <mxCell id="hline" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="30" y="83.2" width="1990" height="1.6" as="geometry" />
+    </mxCell>
+    <mxCell id="v1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="529.2" y="24" width="1.6" height="1720" as="geometry" />
+    </mxCell>
+    <mxCell id="v2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="1029.2" y="24" width="1.6" height="1720" as="geometry" />
+    </mxCell>
+    <mxCell id="v3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="1529.2" y="24" width="1.6" height="1720" as="geometry" />
+    </mxCell>
+
+    <mxCell id="lblA" value="ADMIN" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontFamily=Times New Roman;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="220" y="42" width="120" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="lblK" value="KETUA TIM" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontFamily=Times New Roman;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="720" y="42" width="120" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="lblP" value="PEGAWAI" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontFamily=Times New Roman;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="1220" y="42" width="120" height="24" as="geometry" />
+    </mxCell>
+    <mxCell id="lblM" value="PIMPINAN" style="text;html=1;align=center;verticalAlign=middle;fontSize=15;fontFamily=Times New Roman;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="1715" y="42" width="120" height="24" as="geometry" />
+    </mxCell>
+
+    <!-- ================= ADMIN ================= -->
+    <mxCell id="a_start" value="Mulai" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="220" y="113" width="120" height="44" as="geometry" />
+    </mxCell>
+    <mxCell id="a_d1" value="Data kegiatan&lt;br&gt;(nama, jenis, tanggal mulai/selesai)" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.14;" vertex="1" parent="1">
+      <mxGeometry x="110" y="180" width="340" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="a_p1" value="Menyimpan data kegiatan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="110" y="312" width="340" height="54" as="geometry" />
+    </mxCell>
+    <mxCell id="a_d2" value="Data penugasan&lt;br&gt;(pegawai, peran, jenis pekerjaan,&lt;br&gt;volume, norma waktu, jam per hari)" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.12;" vertex="1" parent="1">
+      <mxGeometry x="110" y="398" width="340" height="120" as="geometry" />
+    </mxCell>
+    <mxCell id="a_p2" value="Pratinjau beban kerja" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="110" y="550" width="340" height="54" as="geometry" />
+    </mxCell>
+    <mxCell id="a_k1" value="Beban melebihi&lt;br&gt;kapasitas?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="140" y="636" width="280" height="110" as="geometry" />
+    </mxCell>
+    <mxCell id="a_p3" value="Menampilkan peringatan beban berlebih" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="110" y="778" width="340" height="54" as="geometry" />
+    </mxCell>
+    <mxCell id="a_k2" value="Tetap&lt;br&gt;dilanjutkan?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="150" y="864" width="260" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="a_d3" value="Jadwal kerja dan penugasan" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.14;" vertex="1" parent="1">
+      <mxGeometry x="110" y="996" width="340" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="a_ar" value="Arsip kegiatan&lt;br&gt;dan penugasan" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;verticalAlign=bottom;spacingBottom=6;" vertex="1" parent="1">
+      <mxGeometry x="150" y="1130" width="260" height="70" as="geometry" />
+    </mxCell>
+    <mxCell id="a_arl" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="150" y="1140.3" width="260" height="1.4" as="geometry" />
+    </mxCell>
+
+    <!-- ================= KETUA TIM ================= -->
+    <mxCell id="k_start" value="Mulai" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="720" y="113" width="120" height="44" as="geometry" />
+    </mxCell>
+    <mxCell id="k_d1" value="Data kegiatan dan penugasan tim&lt;br&gt;(anggota, volume, norma waktu)" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.14;" vertex="1" parent="1">
+      <mxGeometry x="615" y="180" width="330" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="k_p1" value="Pratinjau beban kerja anggota" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="615" y="312" width="330" height="54" as="geometry" />
+    </mxCell>
+    <mxCell id="k_k1" value="Beban melebihi&lt;br&gt;kapasitas?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="645" y="398" width="270" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="k_p2" value="Menampilkan peringatan beban berlebih" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="615" y="520" width="330" height="48" as="geometry" />
+    </mxCell>
+    <mxCell id="k_d2" value="Jadwal kerja anggota tim&lt;br&gt;(jadwal pelaksanaan)" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.14;" vertex="1" parent="1">
+      <mxGeometry x="615" y="620" width="330" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="k_d3" value="Laporan kendala&lt;br&gt;(bulan, uraian kendala, solusi)" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.14;" vertex="1" parent="1">
+      <mxGeometry x="615" y="790" width="330" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="k_p3" value="Menunjuk PIC dan menetapkan tenggat" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="615" y="922" width="330" height="54" as="geometry" />
+    </mxCell>
+    <mxCell id="k_d4" value="Kartu kendala&lt;br&gt;(status terbuka/diproses)" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.14;" vertex="1" parent="1">
+      <mxGeometry x="615" y="1008" width="330" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="k_p4" value="Memverifikasi dan menutup kendala" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="615" y="1140" width="330" height="54" as="geometry" />
+    </mxCell>
+    <mxCell id="k_d5" value="Catatan penutupan kendala&lt;br&gt;(status selesai)" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.14;" vertex="1" parent="1">
+      <mxGeometry x="615" y="1226" width="330" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="k_ar" value="Arsip kendala" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;verticalAlign=bottom;spacingBottom=6;" vertex="1" parent="1">
+      <mxGeometry x="650" y="1358" width="260" height="70" as="geometry" />
+    </mxCell>
+    <mxCell id="k_arl" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=none;" vertex="1" parent="1">
+      <mxGeometry x="650" y="1368.3" width="260" height="1.4" as="geometry" />
+    </mxCell>
+
+    <!-- ================= PEGAWAI ================= -->
+    <mxCell id="p_start" value="Mulai" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="1220" y="638" width="120" height="44" as="geometry" />
+    </mxCell>
+    <mxCell id="p_d1" value="Jadwal kerja dan penugasan&lt;br&gt;(dari Admin/Ketua Tim)" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.14;" vertex="1" parent="1">
+      <mxGeometry x="1110" y="700" width="340" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="p_p1" value="Melaksanakan kegiatan sesuai jadwal" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="1110" y="832" width="340" height="54" as="geometry" />
+    </mxCell>
+    <mxCell id="p_k1" value="Ada kendala?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="1140" y="918" width="280" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="p_d2" value="Laporan kendala&lt;br&gt;(bulan, uraian, solusi)" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.14;" vertex="1" parent="1">
+      <mxGeometry x="1110" y="1040" width="340" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="p_p2" value="Melihat status kegiatan&lt;br&gt;(Belum mulai/Berjalan/Terlambat/Selesai)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="1110" y="1170" width="340" height="70" as="geometry" />
+    </mxCell>
+    <mxCell id="p_end" value="Selesai" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="1220" y="1258" width="120" height="44" as="geometry" />
+    </mxCell>
+
+    <!-- ================= PIMPINAN ================= -->
+    <mxCell id="m_start" value="Mulai" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="1715" y="113" width="120" height="44" as="geometry" />
+    </mxCell>
+    <mxCell id="m_p1" value="Membuka dashboard monitoring" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="1605" y="175" width="340" height="54" as="geometry" />
+    </mxCell>
+    <mxCell id="m_d1" value="Informasi monitoring kegiatan&lt;br&gt;dan beban kerja" style="shape=document;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;size=0.14;" vertex="1" parent="1">
+      <mxGeometry x="1605" y="261" width="340" height="100" as="geometry" />
+    </mxCell>
+    <mxCell id="m_p2" value="Memantau kegiatan dan beban kerja" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="1605" y="393" width="340" height="54" as="geometry" />
+    </mxCell>
+    <mxCell id="m_end" value="Selesai" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="1715" y="463" width="120" height="44" as="geometry" />
+    </mxCell>
+
+    <!-- ===== Keterangan simbol ===== -->
+    <mxCell id="leg" value="KETERANGAN SIMBOL&lt;br&gt;&lt;br&gt;▭  Proses&lt;br&gt;◇  Keputusan&lt;br&gt;▱  Dokumen&lt;br&gt;▤  Arsip&lt;br&gt;◯  Terminator&lt;br&gt;- - -  Rekapitulasi data" style="text;html=1;align=left;verticalAlign=top;fontSize=15;fontFamily=Times New Roman;" vertex="1" parent="1">
+      <mxGeometry x="1605" y="790" width="300" height="240" as="geometry" />
+    </mxCell>
+
+    <!-- ===== Arus ADMIN ===== -->
+    <mxCell id="a1" edge="1" parent="1" source="a_start" target="a_d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="a2" edge="1" parent="1" source="a_d1" target="a_p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="a3" edge="1" parent="1" source="a_p1" target="a_d2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="a4" edge="1" parent="1" source="a_d2" target="a_p2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="a5" edge="1" parent="1" source="a_p2" target="a_k1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="a6" edge="1" parent="1" source="a_k1" target="a_p3" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;labelBackgroundColor=#FFFFFF;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="a7" edge="1" parent="1" source="a_k1" target="a_d3" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=1;entryY=0.25;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="470" y="691" />
+          <mxPoint x="470" y="1020" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="a8" edge="1" parent="1" source="a_p3" target="a_k2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="a9" edge="1" parent="1" source="a_k2" target="a_d3" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;labelBackgroundColor=#FFFFFF;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="a10" edge="1" parent="1" source="a_k2" target="a_d2" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="90" y="914" />
+          <mxPoint x="90" y="458" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="a11" edge="1" parent="1" source="a_d3" target="a_ar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="a12" edge="1" parent="1" source="a_d3" target="p_d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.75;entryX=0;entryY=0.5;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="500" y="1070" />
+          <mxPoint x="500" y="750" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+
+    <!-- ===== Arus KETUA TIM ===== -->
+    <mxCell id="k1" edge="1" parent="1" source="k_start" target="k_d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="k2" edge="1" parent="1" source="k_d1" target="k_p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="k3" edge="1" parent="1" source="k_p1" target="k_k1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="k4" edge="1" parent="1" source="k_k1" target="k_p2" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;labelBackgroundColor=#FFFFFF;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="k5" edge="1" parent="1" source="k_k1" target="k_d2" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=1;entryY=0.5;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="970" y="448" />
+          <mxPoint x="970" y="670" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="k6" edge="1" parent="1" source="k_p2" target="k_d2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="k7" edge="1" parent="1" source="k_d2" target="p_d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;endFill=1;strokeColor=#000000;strokeWidth=1.5;exitX=1;exitY=0.8;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1000" y="700" />
+          <mxPoint x="1000" y="750" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="k8" edge="1" parent="1" source="k_d3" target="k_p3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="k9" edge="1" parent="1" source="k_p3" target="k_d4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="k10" edge="1" parent="1" source="k_d4" target="k_p4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="k11" edge="1" parent="1" source="k_p4" target="k_d5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="k12" edge="1" parent="1" source="k_d5" target="k_ar" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ===== Arus PEGAWAI ===== -->
+    <mxCell id="p1" edge="1" parent="1" source="p_start" target="p_d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="p2" edge="1" parent="1" source="p_d1" target="p_p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="p3" edge="1" parent="1" source="p_p1" target="p_k1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="p4" edge="1" parent="1" source="p_k1" target="p_d2" value="Ya" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;labelBackgroundColor=#FFFFFF;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="p5" edge="1" parent="1" source="p_k1" target="p_p2" value="Tidak" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;fontSize=15;fontFamily=Times New Roman;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;entryX=1;entryY=0.5;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1480" y="968" />
+          <mxPoint x="1480" y="1205" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="p6" edge="1" parent="1" source="p_d2" target="k_d3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;exitX=0;exitY=0.5;entryX=1;entryY=0.5;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="1060" y="1090" />
+          <mxPoint x="1060" y="840" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="p7" edge="1" parent="1" source="p_p2" target="p_end" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ===== Arus PIMPINAN ===== -->
+    <mxCell id="m1" edge="1" parent="1" source="m_start" target="m_p1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="m2" edge="1" parent="1" source="m_p1" target="m_d1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="m3" edge="1" parent="1" source="m_d1" target="m_p2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+    <mxCell id="m4" edge="1" parent="1" source="m_p2" target="m_end" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.5;">
+      <mxGeometry relative="1" as="geometry" />
+    </mxCell>
+
+    <!-- ===== Rekapitulasi data tersimpan (sistem) ===== -->
+    <mxCell id="rk" edge="1" parent="1" source="a_ar" target="m_d1" value="rekapitulasi data tersimpan" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=block;endFill=1;strokeColor=#000000;strokeWidth=1.3;dashed=1;dashPattern=7 5;fontSize=15;fontFamily=Times New Roman;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;entryX=0;entryY=0.5;">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="280" y="1520" />
+          <mxPoint x="1560" y="1520" />
+          <mxPoint x="1560" y="311" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+  </root>
+</mxGraphModel>

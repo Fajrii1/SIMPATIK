@@ -51,7 +51,7 @@ export const DashboardPage: React.FC = () => {
   return (
     <div className="space-y-6 max-w-7xl mx-auto">
       {/* Header Sambutan: Responsif Flex-col ke Flex-row */}
-      <div className="bg-white p-4 sm:p-6 rounded-xl border border-slate-200 shadow-xs flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+      <div data-reveal className="bg-white p-4 sm:p-6 rounded-xl border border-slate-200 shadow-xs flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
         <div>
           <h1 className="text-lg sm:text-xl font-bold text-slate-800">
             Selamat Datang, {user?.nama}
@@ -68,7 +68,7 @@ export const DashboardPage: React.FC = () => {
       </div>
 
       {/* Widget Beban Kerja Pribadi: Grid 1 Col (mobile) -> 2 Col (tablet) -> 4 Col (desktop) */}
-      <div className="bg-white p-4 sm:p-6 rounded-xl border border-slate-200 shadow-xs">
+      <div data-reveal data-reveal-delay="0.05" className="bg-white p-4 sm:p-6 rounded-xl border border-slate-200 shadow-xs">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
           <h2 className="text-sm sm:text-base font-bold text-slate-800 flex items-center gap-2">
             <TrendingUp className="w-5 h-5 text-sky-600 shrink-0" />
@@ -127,7 +127,7 @@ export const DashboardPage: React.FC = () => {
 
       {/* Statistik Administrator & Pimpinan */}
       {stats && (
-        <div>
+        <div data-reveal>
           <h2 className="text-sm sm:text-base font-bold text-slate-800 mb-3">Statistik Kantor BPS Palembang</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4">
             <div className="bg-white p-4 sm:p-5 rounded-xl border border-slate-200 shadow-xs">
@@ -231,7 +231,7 @@ export const DashboardPage: React.FC = () => {
 
       {/* Distribusi kegiatan per tim + peringatan beban (Admin/Pimpinan) */}
       {stats && (
-        <div className="grid grid-cols-1 gap-4 xl:grid-cols-2">
+        <div data-reveal className="grid grid-cols-1 gap-4 xl:grid-cols-2">
           <div className="bg-white p-4 sm:p-5 rounded-xl border border-slate-200 shadow-xs">
             <h2 className="text-sm font-bold text-slate-800 mb-3">Distribusi Kegiatan per Tim</h2>
             {(() => {
@@ -295,7 +295,7 @@ export const DashboardPage: React.FC = () => {
 
       {/* Ringkasan Tim yang Dipimpin (Ketua Tim) */}
       {teamLed && (
-        <div className="bg-sky-50/60 p-4 sm:p-5 rounded-xl border border-sky-100">
+        <div data-reveal className="bg-sky-50/60 p-4 sm:p-5 rounded-xl border border-sky-100">
           <h2 className="text-xs sm:text-sm font-bold text-sky-900 uppercase tracking-wider mb-2">
             Ringkasan Tim yang Anda Pimpin ({teamLed.daftar_tim?.join(', ')})
           </h2>
@@ -317,7 +317,7 @@ export const DashboardPage: React.FC = () => {
       )}
 
       {/* Penugasan Aktif: Tabel Responsif + Card List pada Layar Mobile (<640px) */}
-      <div className="bg-white p-4 sm:p-6 rounded-xl border border-slate-200 shadow-xs">
+      <div data-reveal className="bg-white p-4 sm:p-6 rounded-xl border border-slate-200 shadow-xs">
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-sm sm:text-base font-bold text-slate-800 flex items-center gap-2">
             <Calendar className="w-5 h-5 text-sky-600 shrink-0" />

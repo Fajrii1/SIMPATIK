@@ -1,0 +1,58 @@
+%% Flowmap dokumen sistem penjadwalan dan monitoring beban kerja
+%% Kolom per entitas: Admin | Ketua Tim | Pegawai | Pimpinan
+%% Simbol: [[ ]] dokumen, [( )] arsip, { } keputusan, ([ ]) terminator
+flowchart TD
+
+    subgraph ADMIN[Admin]
+        direction TB
+        A0([Mulai]) --> AD1[[Dokumen: Data kegiatan]]
+        AD1 --> AP1[Menyimpan data kegiatan]
+        AP1 --> AD2[[Dokumen: Data penugasan]]
+        AD2 --> AP2[Pratinjau beban kerja]
+        AP2 --> AK1{Beban melebihi kapasitas?}
+        AK1 -- Ya --> AP3[Menampilkan peringatan beban berlebih]
+        AP3 --> AK2{Tetap dilanjutkan?}
+        AK2 -- Tidak --> AD2
+        AK2 -- Ya --> AD3[[Dokumen: Jadwal kerja dan penugasan]]
+        AK1 -- Tidak --> AD3
+        AD3 --> AR1[(Arsip kegiatan dan penugasan)]
+    end
+
+    subgraph KETUA[Ketua Tim]
+        direction TB
+        K0([Mulai]) --> KD1[[Dokumen: Data kegiatan dan penugasan tim]]
+        KD1 --> KP1[Pratinjau beban kerja anggota]
+        KP1 --> KK1{Beban melebihi kapasitas?}
+        KK1 -- Ya --> KP2[Menampilkan peringatan beban berlebih]
+        KP2 --> KD2[[Dokumen: Jadwal kerja anggota tim]]
+        KK1 -- Tidak --> KD2
+
+        KD3[[Dokumen: Laporan kendala]] --> KP3[Menunjuk PIC dan menetapkan tenggat]
+        KP3 --> KD4[[Kartu kendala: status terbuka/diproses]]
+        KD4 --> KP4[Memverifikasi dan menutup kendala]
+        KP4 --> KD5[[Catatan penutupan kendala: status selesai]]
+        KD5 --> KR1[(Arsip kendala)]
+    end
+
+    subgraph PEGAWAI[Pegawai]
+        direction TB
+        P0([Mulai]) --> PD1[[Dokumen: Jadwal kerja dan penugasan]]
+        PD1 --> PP1[Melaksanakan kegiatan sesuai jadwal]
+        PP1 --> PK1{Ada kendala?}
+        PK1 -- Ya --> PD2[[Dokumen: Laporan kendala]]
+        PK1 -- Tidak --> PP2[Melihat status kegiatan]
+        PP2 --> PEND([Selesai])
+    end
+
+    subgraph PIMPINAN[Pimpinan]
+        direction TB
+        M0([Mulai]) --> MP1[Membuka dashboard monitoring]
+        MP1 --> MD1[[Informasi monitoring kegiatan dan beban kerja]]
+        MD1 --> MP2[Memantau kegiatan dan beban kerja]
+        MP2 --> MEND([Selesai])
+    end
+
+    AD3 -- "rangkap 1" --> PD1
+    KD2 -- "rangkap 1" --> PD1
+    PD2 -- "laporan" --> KD3
+    AR1 -. "rekapitulasi data tersimpan" .-> MD1

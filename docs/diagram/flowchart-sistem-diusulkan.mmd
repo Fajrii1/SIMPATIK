@@ -1,0 +1,66 @@
+%% Diagram alur sistem penjadwalan dan monitoring beban kerja BPS Kota Palembang
+%% Struktur swimlane: SISTEM berada di tengah, diapit oleh aktor.
+%% Urutan lajur kiri-ke-kanan: Admin, Ketua Tim, Sistem, Pegawai, Pimpinan.
+%% Alur bersama (login, validasi, cek hak akses) hanya digambar sekali di lajur Sistem,
+%% lalu dipecah ke tiap aktor berdasarkan hak akses.
+%% Ketua Tim adalah pegawai yang ditunjuk (teams.ketua_id), bukan peran terpisah.
+flowchart TB
+
+    subgraph ADMIN[Admin]
+        direction TB
+        A1[Menetapkan kegiatan<br/>nama, jenis, tanggal] --> A2[Membagi tugas dan menginput<br/>volume serta norma waktu]
+        A2 --> A3([Selesai])
+    end
+
+    subgraph KETUA[Ketua Tim<br/>pegawai yang ditunjuk]
+        direction TB
+        K1[Menyusun kegiatan dan penugasan tim<br/>anggota, volume, norma] --> K2[Memantau pelaksanaan<br/>kegiatan anggota]
+        K2 --> K3[Menangani kendala<br/>PIC, tenggat, status]
+        K3 --> K4[Menutup kendala<br/>status selesai]
+        K4 --> K5([Selesai])
+    end
+
+    subgraph SISTEM[Sistem]
+        direction TB
+        S1[Login ke aplikasi] --> S2[/Input username dan password/]
+        S2 --> S3{Username dan password valid?}
+        S3 -- Tidak --> S4[Menampilkan pesan kesalahan login]
+        S4 --> S2
+        S3 -- Ya --> S5[Mengidentifikasi hak akses pengguna]
+        S5 --> S6{Hak akses pengguna?}
+        S7[Menghitung beban kerja<br/>volume × norma waktu] --> S8[Menyimpan jadwal dan<br/>menetapkan status kegiatan]
+        S8 -. data tersimpan .-> S9[Menyajikan rekapitulasi<br/>monitoring kegiatan]
+    end
+
+    subgraph PEGAWAI[Pegawai]
+        direction TB
+        P1[Melihat penugasan dan jadwal] --> P2[Melaksanakan kegiatan sesuai jadwal]
+        P2 --> P3{Ada kendala?}
+        P3 -- Ya --> P4[Melaporkan kendala<br/>bulan, uraian, solusi]
+        P3 -- Tidak --> P5[Melihat status kegiatan<br/>Belum mulai/Berjalan/Terlambat/Selesai]
+        P5 --> P6([Selesai])
+    end
+
+    subgraph PIMPINAN[Pimpinan]
+        direction TB
+        M1[Membuka dashboard monitoring] --> M2[Memantau kegiatan dan beban kerja]
+        M2 --> M3([Selesai])
+    end
+
+    %% Percabangan hak akses: alur bersama dipecah ke tiap aktor
+    S6 -- Admin --> A1
+    S6 -- Ketua Tim --> K1
+    S6 -- Pegawai --> P1
+    S6 -- Pimpinan --> M1
+
+    %% Proses sistem bersama yang dipakai Admin dan Ketua Tim
+    A2 --> S7
+    K1 --> S7
+    S8 --> A3
+    S8 --> K2
+
+    %% Pelaporan kendala Pegawai kepada Ketua Tim
+    P4 --> K3
+
+    %% Rekapitulasi monitoring untuk Pimpinan
+    S9 -. rekapitulasi .-> M2

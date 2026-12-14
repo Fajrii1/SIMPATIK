@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1560" viewBox="0 0 2400 1560">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/>
+    </marker>
+    <style>
+      .box   { fill:#ffffff; stroke:#000000; stroke-width:1.5; }
+      .txt   { font-family:'Times New Roman', Georgia, serif; font-size:15px; fill:#000000; text-anchor:middle; dominant-baseline:middle; }
+      .lft   { font-family:'Times New Roman', Georgia, serif; font-size:15px; fill:#000000; text-anchor:start; dominant-baseline:middle; }
+      .hdr   { font-family:'Times New Roman', Georgia, serif; font-size:15px; font-weight:bold; fill:#000000; text-anchor:middle; dominant-baseline:middle; letter-spacing:1px; }
+      .sub   { font-family:'Times New Roman', Georgia, serif; font-size:15px; fill:#000000; text-anchor:middle; dominant-baseline:middle; }
+      .edge  { stroke:#000000; stroke-width:1.5; fill:none; marker-end:url(#arrow); }
+      .line  { stroke:#000000; stroke-width:1.5; fill:none; }
+      .dash  { stroke:#000000; stroke-width:1.5; fill:none; marker-end:url(#arrow); stroke-dasharray:8 6; }
+      .yn    { font-family:'Times New Roman', Georgia, serif; font-size:15px; fill:#000000; text-anchor:middle; paint-order:stroke; stroke:#ffffff; stroke-width:5px; stroke-linejoin:round; }
+    </style>
+  </defs>
+
+  <rect width="2400" height="1560" fill="#ffffff"/>
+
+  <!-- ===== Kerangka swimlane: SISTEM di tengah ===== -->
+  <rect class="box" x="30" y="24" width="2340" height="1500"/>
+  <line x1="30" y1="84" x2="2370" y2="84" stroke="#000000" stroke-width="1.5"/>
+  <line x1="480" y1="84" x2="480" y2="1524" stroke="#000000" stroke-width="1.5"/>
+  <line x1="960" y1="84" x2="960" y2="1524" stroke="#000000" stroke-width="1.5"/>
+  <line x1="1460" y1="84" x2="1460" y2="1524" stroke="#000000" stroke-width="1.5"/>
+  <line x1="1960" y1="84" x2="1960" y2="1524" stroke="#000000" stroke-width="1.5"/>
+
+  <text class="hdr" x="255" y="50">ADMIN</text>
+  <text class="hdr" x="730" y="46">KETUA TIM</text>
+  <text class="sub" x="730" y="68">(pegawai yang ditunjuk)</text>
+  <text class="hdr" x="1210" y="50">SISTEM</text>
+  <text class="hdr" x="1700" y="50">PEGAWAI</text>
+  <text class="hdr" x="2165" y="50">PIMPINAN</text>
+
+  <!-- ================= LAJUR SISTEM: autentikasi ================= -->
+  <rect class="box" x="1060" y="110" width="300" height="54"/>
+  <text class="txt" x="1210" y="137">Login ke aplikasi</text>
+
+  <polygon class="box" points="1070,194 1370,194 1350,264 1050,264"/>
+  <text class="txt" x="1210" y="229">
+    <tspan x="1210" dy="-11">Input username</tspan>
+    <tspan x="1210" dy="22">dan password</tspan>
+  </text>
+
+  <polygon class="box" points="1210,294 1360,354 1210,414 1060,354"/>
+  <text class="txt" x="1210" y="354">
+    <tspan x="1210" dy="-11">Username dan</tspan>
+    <tspan x="1210" dy="22">password valid?</tspan>
+  </text>
+
+  <rect class="box" x="1080" y="444" width="260" height="60"/>
+  <text class="txt" x="1210" y="474">
+    <tspan x="1210" dy="-11">Menampilkan pesan</tspan>
+    <tspan x="1210" dy="22">kesalahan login</tspan>
+  </text>
+
+  <rect class="box" x="1060" y="534" width="300" height="64"/>
+  <text class="txt" x="1210" y="566">
+    <tspan x="1210" dy="-11">Mengidentifikasi</tspan>
+    <tspan x="1210" dy="22">hak akses pengguna</tspan>
+  </text>
+
+  <polygon class="box" points="1210,628 1370,688 1210,748 1050,688"/>
+  <text class="txt" x="1210" y="688">
+    <tspan x="1210" dy="-11">Hak akses</tspan>
+    <tspan x="1210" dy="22">pengguna?</tspan>
+  </text>
+
+  <!-- ================= LAJUR SISTEM: proses bersama ================= -->
+  <rect class="box" x="1010" y="920" width="400" height="70"/>
+  <text class="txt" x="1210" y="955">
+    <tspan x="1210" dy="-11">Menghitung beban kerja</tspan>
+    <tspan x="1210" dy="22">(volume &#215; norma waktu)</tspan>
+  </text>
+
+  <rect class="box" x="1010" y="1030" width="400" height="90"/>
+  <text class="txt" x="1210" y="1075">
+    <tspan x="1210" dy="-22">Menyimpan jadwal</tspan>
+    <tspan x="1210" dy="22">dan menetapkan</tspan>
+    <tspan x="1210" dy="22">status kegiatan</tspan>
+  </text>
+
+  <rect class="box" x="1010" y="1300" width="400" height="70"/>
+  <text class="txt" x="1210" y="1335">
+    <tspan x="1210" dy="-11">Menyajikan rekapitulasi</tspan>
+    <tspan x="1210" dy="22">monitoring kegiatan</tspan>
+  </text>
+
+  <!-- ================= KOLOM ADMIN ================= -->
+  <rect class="box" x="60" y="860" width="390" height="66"/>
+  <text class="txt" x="255" y="893">
+    <tspan x="255" dy="-11">Menetapkan kegiatan</tspan>
+    <tspan x="255" dy="22">(nama, jenis, tanggal)</tspan>
+  </text>
+
+  <rect class="box" x="60" y="956" width="390" height="60"/>
+  <text class="txt" x="255" y="986">
+    <tspan x="255" dy="-11">Membagi tugas dan menginput</tspan>
+    <tspan x="255" dy="22">volume serta norma waktu</tspan>
+  </text>
+
+  <ellipse class="box" cx="255" cy="1095" rx="62" ry="22"/>
+  <text class="txt" x="255" y="1095">Selesai</text>
+
+  <!-- ================= KOLOM KETUA TIM ================= -->
+  <rect class="box" x="520" y="860" width="420" height="86"/>
+  <text class="txt" x="730" y="903">
+    <tspan x="730" dy="-22">Menyusun kegiatan dan</tspan>
+    <tspan x="730" dy="22">penugasan tim</tspan>
+    <tspan x="730" dy="22">(anggota, volume, norma)</tspan>
+  </text>
+
+  <rect class="box" x="520" y="1015" width="420" height="60"/>
+  <text class="txt" x="730" y="1045">
+    <tspan x="730" dy="-11">Memantau pelaksanaan</tspan>
+    <tspan x="730" dy="22">kegiatan anggota</tspan>
+  </text>
+
+  <rect class="box" x="520" y="1165" width="420" height="70"/>
+  <text class="txt" x="730" y="1200">
+    <tspan x="730" dy="-11">Menangani kendala</tspan>
+    <tspan x="730" dy="22">(PIC, tenggat, status)</tspan>
+  </text>
+
+  <rect class="box" x="520" y="1270" width="420" height="54"/>
+  <text class="txt" x="730" y="1297">Menutup kendala (status selesai)</text>
+
+  <ellipse class="box" cx="730" cy="1380" rx="62" ry="22"/>
+  <text class="txt" x="730" y="1380">Selesai</text>
+
+  <!-- ================= KOLOM PEGAWAI ================= -->
+  <rect class="box" x="1500" y="860" width="400" height="60"/>
+  <text class="txt" x="1700" y="890">Melihat penugasan dan jadwal</text>
+
+  <rect class="box" x="1500" y="945" width="400" height="60"/>
+  <text class="txt" x="1700" y="975">Melaksanakan kegiatan sesuai jadwal</text>
+
+  <polygon class="box" points="1700,1035 1840,1083 1700,1131 1560,1083"/>
+  <text class="txt" x="1700" y="1083">Ada kendala?</text>
+
+  <rect class="box" x="1500" y="1170" width="400" height="60"/>
+  <text class="txt" x="1700" y="1200">
+    <tspan x="1700" dy="-11">Melaporkan kendala</tspan>
+    <tspan x="1700" dy="22">(bulan, uraian, solusi)</tspan>
+  </text>
+
+  <rect class="box" x="1500" y="1250" width="400" height="76"/>
+  <text class="txt" x="1700" y="1288">
+    <tspan x="1700" dy="-22">Melihat status kegiatan</tspan>
+    <tspan x="1700" dy="22">(Belum mulai/Berjalan/</tspan>
+    <tspan x="1700" dy="22">Terlambat/Selesai)</tspan>
+  </text>
+
+  <ellipse class="box" cx="1700" cy="1390" rx="62" ry="22"/>
+  <text class="txt" x="1700" y="1390">Selesai</text>
+
+  <!-- ================= KOLOM PIMPINAN ================= -->
+  <rect class="box" x="2020" y="860" width="290" height="54"/>
+  <text class="txt" x="2165" y="887">Membuka dashboard monitoring</text>
+
+  <rect class="box" x="1990" y="944" width="350" height="70"/>
+  <text class="txt" x="2165" y="979">
+    <tspan x="2165" dy="-11">Memantau kegiatan</tspan>
+    <tspan x="2165" dy="22">dan beban kerja</tspan>
+  </text>
+
+  <ellipse class="box" cx="2165" cy="1070" rx="62" ry="22"/>
+  <text class="txt" x="2165" y="1070">Selesai</text>
+
+  <!-- ================= ARUS AUTENTIKASI ================= -->
+  <path class="edge" d="M 1210 164 V 194"/>
+  <path class="edge" d="M 1210 264 V 294"/>
+  <path class="edge" d="M 1210 414 V 444"/>
+  <text class="yn" x="1230" y="431">Tidak</text>
+  <path class="edge" d="M 1080 474 H 1020 V 229 H 1060"/>
+  <path class="edge" d="M 1360 354 H 1400 V 566 H 1360"/>
+  <text class="yn" x="1384" y="342">Ya</text>
+  <path class="edge" d="M 1210 598 V 628"/>
+
+  <!-- bus percabangan hak akses -->
+  <path class="line" d="M 1210 748 V 800"/>
+  <path class="line" d="M 255 800 H 2165"/>
+  <path class="edge" d="M 255 800 V 860"/>
+  <path class="edge" d="M 730 800 V 860"/>
+  <path class="edge" d="M 1700 800 V 860"/>
+  <path class="edge" d="M 2165 800 V 860"/>
+
+  <!-- ================= ARUS ADMIN ================= -->
+  <path class="edge" d="M 255 926 V 956"/>
+  <path class="edge" d="M 450 986 H 1010"/>
+  <path class="edge" d="M 1010 1095 H 317"/>
+
+  <!-- ================= ARUS KETUA TIM ================= -->
+  <path class="edge" d="M 940 903 H 985 V 930 H 1010"/>
+  <path class="edge" d="M 1010 1045 H 940"/>
+  <path class="edge" d="M 730 1075 V 1165"/>
+  <path class="edge" d="M 730 1235 V 1270"/>
+  <path class="edge" d="M 730 1324 V 1358"/>
+
+  <!-- ================= ARUS PEGAWAI ================= -->
+  <path class="edge" d="M 1700 920 V 945"/>
+  <path class="edge" d="M 1700 1005 V 1035"/>
+  <path class="edge" d="M 1700 1131 V 1170"/>
+  <text class="yn" x="1722" y="1152">Ya</text>
+  <path class="edge" d="M 1840 1083 H 1930 V 1288 H 1900"/>
+  <text class="yn" x="1862" y="1070">Tidak</text>
+  <path class="edge" d="M 1500 1200 H 940"/>
+  <path class="edge" d="M 1700 1326 V 1368"/>
+
+  <!-- ================= ARUS PIMPINAN ================= -->
+  <path class="edge" d="M 2165 914 V 944"/>
+  <path class="edge" d="M 2165 1014 V 1048"/>
+
+  <!-- ================= PROSES SISTEM ================= -->
+  <path class="edge" d="M 1210 990 V 1030"/>
+  <path class="dash" d="M 1310 1120 V 1300"/>
+  <path class="dash" d="M 1210 1370 V 1450 H 2250 V 1014"/>
+  <text class="yn" x="1720" y="1438">rekapitulasi monitoring</text>
+  <text class="yn" x="1322" y="1250">data tersimpan</text>
+
+  <!-- ================= KETERANGAN SIMBOL ================= -->
+  <text class="lft" x="64" y="1210" font-weight="bold">KETERANGAN SIMBOL</text>
+  <text class="lft" x="64" y="1248">&#9633;  Proses</text>
+  <text class="lft" x="64" y="1282">&#9671;  Keputusan</text>
+  <text class="lft" x="64" y="1316">&#9649;  Input</text>
+  <text class="lft" x="64" y="1350">&#9711;  Terminator</text>
+  <text class="lft" x="64" y="1384">- - -  Data tersimpan</text>
+</svg>

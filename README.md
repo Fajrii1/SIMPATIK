@@ -5,7 +5,7 @@ Aplikasi web untuk menyusun jadwal kegiatan statistik lintas tim, menugaskan peg
 ## Teknologi
 
 - Backend: Laravel 12, PHP 8.2, Laravel Sanctum, REST API, Laravel Excel, DomPDF
-- Frontend: React 19, TypeScript, Vite, Tailwind CSS 4, FullCalendar, Recharts
+- Frontend: React 19, TypeScript, Vite, Tailwind CSS 4, FullCalendar, Recharts, GSAP (ScrollTrigger)
 - Database: MySQL/MariaDB
 
 Struktur repo: satu repo dengan dua folder `backend/` dan `frontend/`.

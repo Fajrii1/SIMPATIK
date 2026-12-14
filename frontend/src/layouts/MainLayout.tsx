@@ -19,6 +19,7 @@ import {
   User as UserIcon,
 } from "lucide-react";
 import api from "../services/api";
+import { useScrollReveal } from "../hooks/useScrollReveal";
 
 const SIDEBAR_COLLAPSED_KEY = "simpatik.sidebar.collapsed";
 
@@ -40,6 +41,9 @@ export const MainLayout: React.FC = () => {
   const [confirmLogout, setConfirmLogout] = useState(false);
   const [loggingOut, setLoggingOut] = useState(false);
   const profileRef = useRef<HTMLDivElement>(null);
+  const mainRef = useRef<HTMLElement | null>(null);
+
+  useScrollReveal(mainRef);
 
   const fetchUnread = async () => {
     try {
@@ -427,7 +431,7 @@ export const MainLayout: React.FC = () => {
         </header>
 
         {/* Dynamic Outlet Container */}
-        <main className="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8">
+        <main ref={mainRef} className="flex-1 overflow-y-auto p-4 sm:p-6 lg:p-8">
           <Outlet />
         </main>
       </div>
